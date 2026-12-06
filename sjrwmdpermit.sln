@@ -1,0 +1,41 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37906.3 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "sjrwmdpermit", ".", "{A24EA30A-82C9-4AF9-A9F0-8A836465B084}"
+	ProjectSection(WebsiteProperties) = preProject
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.8"
+		Debug.AspNetCompiler.VirtualPath = "/localhost_62196"
+		Debug.AspNetCompiler.PhysicalPath = "..\sjrprmt\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_62196\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/localhost_62196"
+		Release.AspNetCompiler.PhysicalPath = "..\sjrprmt\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_62196\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "62196"
+		SlnRelativePath = "..\sjrprmt\"
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A24EA30A-82C9-4AF9-A9F0-8A836465B084}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A24EA30A-82C9-4AF9-A9F0-8A836465B084}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FFB0AF49-1CDA-475F-83DC-9FEDC171E7C2}
+	EndGlobalSection
+EndGlobal
